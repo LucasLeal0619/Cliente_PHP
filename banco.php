@@ -11,5 +11,5 @@ if ($conexao->connect_error) {
     die("Erro ao conectar com o banco de dados: " . $conexao->connect_error);
 }
 
-echo "Conexão com o banco de dados feita com sucesso!<br>";
+echo "Conexão com o banco de dados feita com sucesso!<br><br>";
 ?>
