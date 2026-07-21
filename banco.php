@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $usuario = "root";
-$senha = "";
+$senha = "Jacuba0619#";
 $banco = "db_atividade";
 $porta = 3306;
 
