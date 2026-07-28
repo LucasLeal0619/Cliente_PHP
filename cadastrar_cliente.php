@@ -9,6 +9,7 @@
 <body>
     <div class="form-container">
         <h1>Formulário de Cadastro de Clientes</h1>
+        <p><a href="listar_clientes.php">Ver clientes</a></p>
         <form action="./salvar_cliente.php" method="post">
         <input type="text" name="nome" placeholder="Digite o seu nome" required>
         <input type="text" name="idade" placeholder="Digite a sua idade" required>

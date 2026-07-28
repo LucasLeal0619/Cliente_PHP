@@ -7,11 +7,12 @@ $email = $_POST['email'];
 $telefone = $_POST['telefone'];
 $cidade = $_POST['cidade'];
 
-$conexao->query("ALTER TABLE cliente MODIFY telefone VARCHAR(20) NOT NULL");
-
 $sql = "INSERT INTO cliente (nome, idade, email, telefone, cidade) VALUES ('$nome', '$idade', '$email', '$telefone', '$cidade')";
 
-$conexao->query($sql);
-
-echo "Cliente cadastrado com sucesso!";
+if ($conexao->query($sql) === TRUE) {
+    header("Location: listar_clientes.php");
+    exit();
+} else {
+    echo "Erro ao cadastrar cliente: " . $conexao->error;
+}
 ?>

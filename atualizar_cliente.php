@@ -8,8 +8,6 @@ $email = $_POST['email'];
 $telefone = $_POST['telefone'];
 $cidade = $_POST['cidade'];
 
-$conexao->query("ALTER TABLE cliente MODIFY telefone VARCHAR(20) NOT NULL");
-
 $sql = "UPDATE cliente SET nome='$nome', idade='$idade', email='$email', telefone='$telefone', cidade='$cidade' WHERE id_Cliente=$id";
 
 if ($conexao->query($sql) === TRUE) {
